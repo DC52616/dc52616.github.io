@@ -28,7 +28,7 @@ layout: default
   <div class="container">
     <div class="section-header">
       <h2>Portfolio</h2>
-      <p class="section-subtitle">Some of my favorite personal and coursework projects</p>
+      <p class="section-subtitle">Research, startup, coursework, and personal projects</p>
     </div>
     
     <div class="projects-grid-featured">
@@ -125,23 +125,26 @@ layout: default
             <span class="skill-tag">CAD/CAM/FEA</span>
             <span class="skill-tag">Prototyping</span>
             <span class="skill-tag">3D Printing</span>
-            <span class="skill-tag">Laser Cutting</span>
+            <span class="skill-tag">Test Fixtures</span>
           </div>
         </div>
         <div class="skill-category">
           <h3><i class="fas fa-code"></i> Software</h3>
           <div class="skill-tags">
-            <span class="skill-tag">Fusion</span>
+            <span class="skill-tag">Fusion 360</span>
+            <span class="skill-tag">SolidWorks</span>
             <span class="skill-tag">Onshape</span>
-            <span class="skill-tag">Arduino</span>
+            <span class="skill-tag">Python</span>
             <span class="skill-tag">MATLAB</span>
+            <span class="skill-tag">Arduino</span>
           </div>
         </div>
         <div class="skill-category">
           <h3><i class="fas fa-tools"></i> Shop Skills</h3>
           <div class="skill-tags">
-            <span class="skill-tag">Mill</span>
+            <span class="skill-tag">Mill/CNC</span>
             <span class="skill-tag">Lathe</span>
+            <span class="skill-tag">Sheet Metal</span>
             <span class="skill-tag">Welding</span>
             <span class="skill-tag">Casting</span>
             <span class="skill-tag">Woodworking</span>
@@ -150,9 +153,9 @@ layout: default
         <div class="skill-category">
           <h3><i class="fas fa-microchip"></i> Electronics</h3>
           <div class="skill-tags">
-            <span class="skill-tag">Arduino</span>
             <span class="skill-tag">Soldering</span>
-            <span class="skill-tag">Circuits</span>
+            <span class="skill-tag">Encoders</span>
+            <span class="skill-tag">Motor Drivers</span>
             <span class="skill-tag">Sensors</span>
             <span class="skill-tag">Motors/Actuators</span>
           </div>
